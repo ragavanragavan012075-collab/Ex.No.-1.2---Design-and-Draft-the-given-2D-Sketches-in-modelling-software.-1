@@ -44,7 +44,8 @@
  ## OUTPUT
  <img width="1920" height="1080" alt="edmex2scketch" src="https://github.com/user-attachments/assets/816d0125-a0f0-4052-8b55-61dcb868c2fc" />
  <img width="1920" height="1080" alt="edmex2" src="https://github.com/user-attachments/assets/d45ce3cb-e19d-4d70-921f-b839bd350de6" />
- <img width="1920" height="1080" alt="edmex2draw" src="https://github.com/user-attachments/assets/d85c8283-1070-4f1f-89ce-d46e9e2c7bef" />
+ <img width="812" height="572" alt="Screenshot 2026-10-08 190350" src="https://github.com/user-attachments/assets/6eaeb1f4-39d3-4ec6-b13a-32c6772d548a" />
+
 
  
  ## RESULT
